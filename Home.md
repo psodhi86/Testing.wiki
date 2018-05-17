@@ -17,7 +17,8 @@ Enable your device to use your workstation as a proxy by going back to your mobi
 
 ![](https://github.com/psodhi86/Testing/blob/master/images/three.png)
 
-API calls for HTTPS requests
+**API calls for HTTPS requests**
+
 If you mobile application uses HTTPS/SSL to secure traffic from clients, you need to enable the “Capture HTTPS CONNECTs,” Decrypt HTTPS traffic,” and “Ignore server certificate errors” on the HTTPS tab. To enable the SSL proxy in Charles, you need to do the following:
 	•	Go to Proxy > SSL Proxying Settings
 	•	Click add and enter the host name but leave the port empty
