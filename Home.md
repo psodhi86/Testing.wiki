@@ -1,4 +1,4 @@
-How Charles proxy work for Android 6+ :
+# How Charles proxy work for Android 6+ :
 
 1.	Configure WiFi + proxy (how Charles requires it). Connect it.
 
