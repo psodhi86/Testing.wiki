@@ -43,7 +43,7 @@ If you mobile application uses HTTPS/SSL to secure traffic from clients, you nee
         </trust-anchors>
     </debug-overrides>
 </network-security-config>
-  5.  Launch Charles and app and have fun.
+   5.  Launch Charles and app and have fun.
 
 
 
