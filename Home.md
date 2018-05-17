@@ -31,6 +31,7 @@ If you mobile application uses HTTPS/SSL to secure traffic from clients, you nee
    3.  Put the attribute android:networkSecurityConfig="@xml/network_security_config" to <application> at Manifest.xml
    4.  Create res/xml/network_security_config.xml with content as follows:
  <?xml version="1.0" encoding="utf-8"?>
+```xml
 <network-security-config>
     <base-config>
         <trust-anchors>
@@ -43,6 +44,7 @@ If you mobile application uses HTTPS/SSL to secure traffic from clients, you nee
         </trust-anchors>
     </debug-overrides>
 </network-security-config>
+```
    5.  Launch Charles and app and have fun.
 
 
