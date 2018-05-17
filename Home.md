@@ -6,7 +6,9 @@
 
 	•	Make your workstation act as a proxy server. To do this, install [Charles](https://www.charlesproxy.com/download/), which is an HTTP proxy/HTTP monitor/Reverse proxy that enables a developer to view all of the HTTP and SSL/HTTPS traffic between their machine and the internet. This includes requests, responses, and the HTTP headers (which contain the cookies and caching information).
 	•	Launch the proxy tool
+
 **Connect your Device to the Proxy tool**
+
 Enable your device to use your workstation as a proxy by going back to your mobile device’s wifi connection settings and entering your workstation’s network IP address (in Charles: Help > Local IP Address) in the proxy server field, including the port number that you saw in Charles (Proxy > Proxy Settings > Port under HTTP Proxy field).
 
 ￼![](https://github.com/psodhi86/Testing/blob/master/images/one.png)
